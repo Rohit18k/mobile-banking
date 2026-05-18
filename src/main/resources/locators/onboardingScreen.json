@@ -1,0 +1,26 @@
+{
+  "splashLogo": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/img_splash" },
+    "ios":     { "type": "accessibilityId", "value": "splash_logo" }
+  },
+  "languageEnglish": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"English\")" },
+    "ios":     { "type": "accessibilityId",    "value": "lang_english" }
+  },
+  "languageHindi": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"हिन्दी\")" },
+    "ios":     { "type": "accessibilityId",    "value": "lang_hindi" }
+  },
+  "proceedButton": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/btn_proceed" },
+    "ios":     { "type": "accessibilityId", "value": "proceed_button" }
+  },
+  "permissionAllow": {
+    "android": { "type": "id",              "value": "com.android.permissioncontroller:id/permission_allow_button" },
+    "ios":     { "type": "accessibilityId", "value": "Allow" }
+  },
+  "skipTutorialButton": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/btn_skip" },
+    "ios":     { "type": "accessibilityId", "value": "skip_tutorial" }
+  }
+}

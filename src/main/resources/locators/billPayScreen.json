@@ -1,0 +1,38 @@
+{
+  "screenTitle": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_billpay_title" },
+    "ios":     { "type": "accessibilityId", "value": "billpay_title" }
+  },
+  "billerCategoryElectricity": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"Electricity\")" },
+    "ios":     { "type": "accessibilityId",    "value": "biller_category_electricity" }
+  },
+  "billerCategoryMobile": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"Mobile Postpaid\")" },
+    "ios":     { "type": "accessibilityId",    "value": "biller_category_mobile" }
+  },
+  "billerNameDropdown": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/dropdown_biller" },
+    "ios":     { "type": "accessibilityId", "value": "biller_dropdown" }
+  },
+  "consumerNumberField": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_consumer_number" },
+    "ios":     { "type": "accessibilityId", "value": "consumer_number_field" }
+  },
+  "fetchBillButton": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/btn_fetch_bill" },
+    "ios":     { "type": "accessibilityId", "value": "fetch_bill_button" }
+  },
+  "billAmount": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_bill_amount" },
+    "ios":     { "type": "accessibilityId", "value": "bill_amount" }
+  },
+  "payButton": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/btn_pay" },
+    "ios":     { "type": "accessibilityId", "value": "pay_button" }
+  },
+  "successMessage": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_billpay_success" },
+    "ios":     { "type": "accessibilityId", "value": "billpay_success" }
+  }
+}

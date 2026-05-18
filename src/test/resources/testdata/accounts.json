@@ -1,0 +1,44 @@
+{
+  "valid_user": [
+    {
+      "accountNumber": "111122223333",
+      "accountType": "SAVINGS",
+      "ifsc": "ICIC0000001",
+      "branch": "Mumbai Main",
+      "balance": 50000.00,
+      "currency": "INR",
+      "status": "ACTIVE"
+    },
+    {
+      "accountNumber": "111122224444",
+      "accountType": "SALARY",
+      "ifsc": "ICIC0000001",
+      "branch": "Mumbai Main",
+      "balance": 75000.00,
+      "currency": "INR",
+      "status": "ACTIVE"
+    }
+  ],
+  "premier_user": [
+    {
+      "accountNumber": "222233334444",
+      "accountType": "SAVINGS",
+      "ifsc": "ICIC0000002",
+      "branch": "Bangalore Premier",
+      "balance": 500000.00,
+      "currency": "INR",
+      "status": "ACTIVE"
+    }
+  ],
+  "corporate_user": [
+    {
+      "accountNumber": "333344445555",
+      "accountType": "CURRENT",
+      "ifsc": "ICIC0000003",
+      "branch": "Delhi Corporate",
+      "balance": 2500000.00,
+      "currency": "INR",
+      "status": "ACTIVE"
+    }
+  ]
+}

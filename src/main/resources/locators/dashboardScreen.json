@@ -1,0 +1,46 @@
+{
+  "dashboardTitle": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_dashboard_title" },
+    "ios":     { "type": "accessibilityId", "value": "dashboard_title" }
+  },
+  "welcomeMessage": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_welcome" },
+    "ios":     { "type": "accessibilityId", "value": "welcome_message" }
+  },
+  "accountBalance": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_balance" },
+    "ios":     { "type": "accessibilityId", "value": "account_balance" }
+  },
+  "accountNumber": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_account_number" },
+    "ios":     { "type": "accessibilityId", "value": "account_number" }
+  },
+  "fundsTransferTile": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"Funds Transfer\")" },
+    "ios":     { "type": "accessibilityId",    "value": "tile_funds_transfer" }
+  },
+  "billPayTile": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"Bill Pay\")" },
+    "ios":     { "type": "accessibilityId",    "value": "tile_bill_pay" }
+  },
+  "scanPayTile": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"Scan & Pay\")" },
+    "ios":     { "type": "accessibilityId",    "value": "tile_scan_pay" }
+  },
+  "rechargeTile": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"Recharge\")" },
+    "ios":     { "type": "accessibilityId",    "value": "tile_recharge" }
+  },
+  "cardsTile": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"Cards\")" },
+    "ios":     { "type": "accessibilityId",    "value": "tile_cards" }
+  },
+  "investmentsTile": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"Investments\")" },
+    "ios":     { "type": "accessibilityId",    "value": "tile_investments" }
+  },
+  "logoutButton": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/btn_logout" },
+    "ios":     { "type": "accessibilityId", "value": "logout_button" }
+  }
+}

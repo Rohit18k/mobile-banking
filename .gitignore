@@ -1,0 +1,72 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.springBeans
+.factorypath
+.apt_generated/
+.apt_generated_test/
+bin/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+log4j2.log
+
+# Reports & test artifacts
+test-output/
+allure-results/
+allure-report/
+extent-reports/
+screenshots/
+videos/
+device-logs/
+appium-logs/
+recordings/
+
+# Cucumber
+cucumber-reports/
+cucumber-html-reports/
+
+# Environment / secrets
+.env
+.env.local
+*.keystore
+secrets.properties
+
+# Build apps (large binaries should not be committed)
+apps/*.apk
+apps/*.ipa
+apps/*.app
+apps/*.zip
+
+# Node (for any helper scripts)
+node_modules/

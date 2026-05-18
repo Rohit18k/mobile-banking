@@ -1,0 +1,54 @@
+{
+  "screenTitle": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_ft_title" },
+    "ios":     { "type": "accessibilityId", "value": "funds_transfer_title" }
+  },
+  "transferTypeWithinIcici": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"Within ICICI Bank\")" },
+    "ios":     { "type": "accessibilityId",    "value": "transfer_type_within_icici" }
+  },
+  "transferTypeOtherBank": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"Other Bank\")" },
+    "ios":     { "type": "accessibilityId",    "value": "transfer_type_other_bank" }
+  },
+  "transferTypeUpi": {
+    "android": { "type": "androidUIAutomator", "value": "new UiSelector().text(\"UPI\")" },
+    "ios":     { "type": "accessibilityId",    "value": "transfer_type_upi" }
+  },
+  "fromAccountDropdown": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/dropdown_from_account" },
+    "ios":     { "type": "accessibilityId", "value": "from_account_dropdown" }
+  },
+  "beneficiaryDropdown": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/dropdown_beneficiary" },
+    "ios":     { "type": "accessibilityId", "value": "beneficiary_dropdown" }
+  },
+  "amountField": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_amount" },
+    "ios":     { "type": "accessibilityId", "value": "amount_field" }
+  },
+  "remarksField": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_remarks" },
+    "ios":     { "type": "accessibilityId", "value": "remarks_field" }
+  },
+  "continueButton": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/btn_continue" },
+    "ios":     { "type": "accessibilityId", "value": "continue_button" }
+  },
+  "confirmButton": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/btn_confirm" },
+    "ios":     { "type": "accessibilityId", "value": "confirm_button" }
+  },
+  "successMessage": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_success" },
+    "ios":     { "type": "accessibilityId", "value": "success_message" }
+  },
+  "transactionReference": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_txn_ref" },
+    "ios":     { "type": "accessibilityId", "value": "transaction_reference" }
+  },
+  "errorMessage": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_error" },
+    "ios":     { "type": "accessibilityId", "value": "error_message" }
+  }
+}

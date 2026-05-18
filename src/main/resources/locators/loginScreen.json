@@ -1,0 +1,30 @@
+{
+  "userIdField": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_user_id" },
+    "ios":     { "type": "accessibilityId", "value": "user_id_field" }
+  },
+  "mpinField": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_mpin" },
+    "ios":     { "type": "accessibilityId", "value": "mpin_field" }
+  },
+  "loginButton": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/btn_login" },
+    "ios":     { "type": "accessibilityId", "value": "login_button" }
+  },
+  "biometricLoginButton": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/btn_biometric" },
+    "ios":     { "type": "accessibilityId", "value": "biometric_button" }
+  },
+  "forgotMpinLink": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_forgot_mpin" },
+    "ios":     { "type": "accessibilityId", "value": "forgot_mpin_link" }
+  },
+  "errorMessage": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_error" },
+    "ios":     { "type": "accessibilityId", "value": "error_message" }
+  },
+  "loginScreenTitle": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_login_title" },
+    "ios":     { "type": "accessibilityId", "value": "login_title" }
+  }
+}

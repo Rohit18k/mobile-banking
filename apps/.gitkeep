@@ -1,0 +1,4 @@
+# Place ICICI iMobile build artefacts here:
+#   - imobile-android.apk
+#   - imobile-ios.app  (zipped) or .ipa
+# These are deliberately gitignored to avoid committing large binaries.

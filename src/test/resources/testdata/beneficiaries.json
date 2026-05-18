@@ -1,0 +1,33 @@
+{
+  "icici_beneficiary": {
+    "name": "Amit Kumar",
+    "accountNumber": "123456789012",
+    "ifscCode": "ICIC0001234",
+    "bankName": "ICICI Bank",
+    "type": "WITHIN_ICICI",
+    "nickname": "Amit-ICICI"
+  },
+  "other_bank_beneficiary": {
+    "name": "Priya Sharma",
+    "accountNumber": "987654321098",
+    "ifscCode": "HDFC0005678",
+    "bankName": "HDFC Bank",
+    "type": "OTHER_BANK",
+    "nickname": "Priya-HDFC"
+  },
+  "upi_beneficiary": {
+    "name": "Ravi Verma",
+    "upiId": "ravi.verma@icici",
+    "type": "UPI",
+    "mobileNumber": "+919876543220",
+    "nickname": "Ravi-UPI"
+  },
+  "self_account_beneficiary": {
+    "name": "Self - Savings",
+    "accountNumber": "111122223333",
+    "ifscCode": "ICIC0000001",
+    "bankName": "ICICI Bank",
+    "type": "WITHIN_ICICI",
+    "nickname": "Self-Savings"
+  }
+}

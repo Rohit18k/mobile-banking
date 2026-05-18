@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN" monitorInterval="30">
+
+    <Properties>
+        <Property name="LOG_PATTERN">
+            %d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n
+        </Property>
+        <Property name="LOG_DIR">logs</Property>
+    </Properties>
+
+    <Appenders>
+        <!-- Console -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+        </Console>
+
+        <!-- All log file (rolling) -->
+        <RollingFile name="FileAppender"
+                     fileName="${LOG_DIR}/imobile-automation.log"
+                     filePattern="${LOG_DIR}/archive/imobile-automation-%d{yyyy-MM-dd}-%i.log.gz">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+            <Policies>
+                <SizeBasedTriggeringPolicy size="10 MB"/>
+                <TimeBasedTriggeringPolicy interval="1"/>
+            </Policies>
+            <DefaultRolloverStrategy max="20"/>
+        </RollingFile>
+
+        <!-- Errors only -->
+        <RollingFile name="ErrorAppender"
+                     fileName="${LOG_DIR}/imobile-errors.log"
+                     filePattern="${LOG_DIR}/archive/imobile-errors-%d{yyyy-MM-dd}-%i.log.gz">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+            <ThresholdFilter level="ERROR" onMatch="ACCEPT" onMismatch="DENY"/>
+            <Policies>
+                <SizeBasedTriggeringPolicy size="10 MB"/>
+            </Policies>
+        </RollingFile>
+    </Appenders>
+
+    <Loggers>
+        <!-- Quiet down chatty libraries -->
+        <Logger name="io.netty"          level="WARN" additivity="false"><AppenderRef ref="Console"/></Logger>
+        <Logger name="io.appium.java_client.remote" level="WARN" additivity="false"><AppenderRef ref="Console"/></Logger>
+        <Logger name="org.apache.http"   level="WARN" additivity="false"><AppenderRef ref="Console"/></Logger>
+
+        <!-- Framework loggers -->
+        <Logger name="com.icici.imobile" level="DEBUG" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileAppender"/>
+            <AppenderRef ref="ErrorAppender"/>
+        </Logger>
+
+        <Root level="INFO">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileAppender"/>
+            <AppenderRef ref="ErrorAppender"/>
+        </Root>
+    </Loggers>
+</Configuration>

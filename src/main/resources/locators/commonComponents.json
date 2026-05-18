@@ -1,0 +1,26 @@
+{
+  "alertOkButton": {
+    "android": { "type": "id",              "value": "android:id/button1" },
+    "ios":     { "type": "accessibilityId", "value": "OK" }
+  },
+  "alertCancelButton": {
+    "android": { "type": "id",              "value": "android:id/button2" },
+    "ios":     { "type": "accessibilityId", "value": "Cancel" }
+  },
+  "loadingSpinner": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/loading_spinner" },
+    "ios":     { "type": "accessibilityId", "value": "loading_indicator" }
+  },
+  "toastMessage": {
+    "android": { "type": "xpath",           "value": "//android.widget.Toast" },
+    "ios":     { "type": "accessibilityId", "value": "toast_message" }
+  },
+  "backButton": {
+    "android": { "type": "accessibilityId", "value": "Navigate up" },
+    "ios":     { "type": "accessibilityId", "value": "back_button" }
+  },
+  "closeButton": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/btn_close" },
+    "ios":     { "type": "accessibilityId", "value": "close_button" }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "otpField": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_otp" },
+    "ios":     { "type": "accessibilityId", "value": "otp_field" }
+  },
+  "otpField1": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_otp_1" },
+    "ios":     { "type": "accessibilityId", "value": "otp_field_1" }
+  },
+  "otpField2": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_otp_2" },
+    "ios":     { "type": "accessibilityId", "value": "otp_field_2" }
+  },
+  "otpField3": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_otp_3" },
+    "ios":     { "type": "accessibilityId", "value": "otp_field_3" }
+  },
+  "otpField4": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_otp_4" },
+    "ios":     { "type": "accessibilityId", "value": "otp_field_4" }
+  },
+  "otpField5": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_otp_5" },
+    "ios":     { "type": "accessibilityId", "value": "otp_field_5" }
+  },
+  "otpField6": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/edt_otp_6" },
+    "ios":     { "type": "accessibilityId", "value": "otp_field_6" }
+  },
+  "submitButton": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/btn_otp_submit" },
+    "ios":     { "type": "accessibilityId", "value": "otp_submit" }
+  },
+  "resendOtpLink": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_resend_otp" },
+    "ios":     { "type": "accessibilityId", "value": "resend_otp_link" }
+  },
+  "errorMessage": {
+    "android": { "type": "id",              "value": "com.csam.icici.bank.imobile:id/txt_otp_error" },
+    "ios":     { "type": "accessibilityId", "value": "otp_error" }
+  }
+}
