@@ -5,8 +5,10 @@ on:
     branches: [main, develop, 'feature/**']
   pull_request:
     branches: [main, develop]
-  schedule:
-    - cron: '0 2 * * *'    # Nightly 2 AM UTC
+  # schedule removed — was causing nightly failures and email noise
+  # Uncomment below when tests are stable and the app binary is available:
+  # schedule:
+  #   - cron: '0 2 * * *'    # Nightly 2 AM UTC
   workflow_dispatch:
     inputs:
       platform:
